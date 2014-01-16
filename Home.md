@@ -14,4 +14,4 @@ _[Screenshot of current development stage]_
  4. Challenges and Design Decisions
     1. Datenmodell
     2. RESTful API
-    3. Kombination der Land- und Wahlkreise
+    3. Merge and overlay of Land- und Wahlkreise
