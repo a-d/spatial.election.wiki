@@ -48,7 +48,7 @@ CREATE TABLE public.wahlkreise_meta
   wkr_nr smallint NOT NULL,
   population bigint NOT NULL,
   CONSTRAINT prim PRIMARY KEY (wkr_nr)
-)
+);
 INSERT INTO wahlkreise_meta (SELECT wkr_nr, 1 FROM wahlkreise);
 ```
 
