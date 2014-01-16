@@ -1,9 +1,11 @@
-Frontend
+## Frontend
 
-AngularJS
-Twitter Bootstrap
-d3.js
+* AngularJS
+* Twitter Bootstrap
+* d3.js
 
-Backend
-Jetty
-hibernate.spatial
+***
+
+## Backend
+* Jetty
+* hibernate.spatial
