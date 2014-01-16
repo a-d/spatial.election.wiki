@@ -3,8 +3,8 @@ _[Screenshot of current development stage]_
 # Structure
 
 1. Project 
- 1. Description
- 2. Requirements
+ 1. [Description](https://github.com/a-d/spatial.election/wiki/Description)
+ 2. [Requirements](https://github.com/a-d/spatial.election/wiki/Requirements)
 
 2. Implementation
  1. [Strategy](https://github.com/a-d/spatial.election/wiki/Strategy)
