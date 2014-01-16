@@ -12,6 +12,6 @@ _[Screenshot of current development stage]_
  3. Development Stages
     1. [Wahlkreise and Landkreise](https://github.com/a-d/spatial.election/wiki/Wahlkreise-and-Landkreise)
  4. Challenges and Design Decision
-    1. Wahl- und Landkreise
-    2. Datenmodell
-    3. RESTful API
+    1. Datenmodell
+    2. RESTful API
+    3. Kombination der Land- und Wahlkreise
