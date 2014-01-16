@@ -1,11 +1,13 @@
-## Frontend
+### Frontend
 
-* AngularJS
-* Twitter Bootstrap
-* d3.js
+[**AngularJS**](http://angularjs.org/)  
+
+[**Twitter Bootstrap**](http://getbootstrap.com/components/)  
+
+[**d3.js**](http://d3js.org/)  
 
 ***
 
-## Backend
-* Jetty
-* hibernate.spatial
+### Backend
+Jetty  
+hibernate.spatial
