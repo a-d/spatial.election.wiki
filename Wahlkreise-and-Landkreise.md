@@ -19,6 +19,7 @@ Available Layers
  * Download: [SHP, LATIN1-Encoding](http://www.bundeswahlleiter.de/de/bundestagswahlen/BTW_BUND_13/wahlkreiseinteilung/wahlkreisgeometrie/Geometrie_Wahlkreise_18DBT_VG1000_ETRS89.zip)
  * Projection: **EPSG:3044 - ETRS89 / ETRS-TM32**
 * [Landkreise](http://download.geofabrik.de/europe/germany.html)
+ * Download [SHP, LATIN1-Encoding](http://www.arcgis.com/home/item.html?id=ae25571c60d94ce5b7fcbf74e27c00e0)
  * Projection: **EPSG:4326 - WGS84**
 
 ### Visualization
