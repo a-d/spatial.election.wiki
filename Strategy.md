@@ -1,1 +1,1 @@
-Single Page Application connected to database via RESTful API
+Single Page Web Application connected to database via RESTful API
