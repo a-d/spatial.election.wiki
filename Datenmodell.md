@@ -20,11 +20,31 @@ CREATE TABLE public.party (
 **Constituency Data**  
 Constituency 1<->n ConstituencyData  
 ConstituencyData(Constituency_ID, Key(string), Value(string/int/etc))  
-
+```
+CREATE TABLE public.constituency_data
+(
+  gid BIGINT NOT NULL,
+  key CHARACTER VARYING(255),
+  value BIGINT NOT NULL,
+  CONSTRAINT belongs_to_constituency FOREIGN KEY (gid)
+      REFERENCES constituency (gid) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION
+)
+```
 **County Data**  
 County 1 <-> n CountyData  
 CountyData(County_ID, Key(string), Value(string/int/etc))  
-
+```
+CREATE TABLE public.county_data
+(
+  gid BIGINT NOT NULL,
+  key CHARACTER VARYING(255),
+  value BIGINT NOT NULL,
+  CONSTRAINT belongs_to_county FOREIGN KEY (gid)
+      REFERENCES county (gid) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION
+)
+```
 **County**  
 County(County_ID, Name, Nr, coordinates)  
 
