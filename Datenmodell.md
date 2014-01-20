@@ -2,7 +2,8 @@
 Constituency 1<->n ElectionResult n<->1 Party  
 ElectionResult(Constituency_ID, Party_ID, Votes)  
 ```
-CREATE TABLE public.electionResult (
+CREATE TABLE public.electionResult 
+(
 	constituencyId INTEGER NOT NULL,
 	partyId INTEGER NOT NULL,
 	votes INTEGER,
@@ -11,7 +12,8 @@ CREATE TABLE public.electionResult (
 ```
 Party(Party_ID, Name)  
 ```
-CREATE TABLE public.party (
+CREATE TABLE public.party 
+(
 	partyId SERIAL NOT NULL,
 	name CHARACTER(200),
 	PRIMARY KEY(partyId)
