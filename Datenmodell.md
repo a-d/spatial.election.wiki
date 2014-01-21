@@ -1,13 +1,14 @@
 **Election Results**  
 Constituency 1<->n ElectionResult n<->1 Party  
-ElectionResult(Constituency_ID, Party_ID, Votes)  
+ElectionResult(Constituency_ID, Party_ID, electionYear, Votes)  
 ```
 CREATE TABLE public.electionResult 
 (
 	constituencyId INTEGER NOT NULL,
 	partyId INTEGER NOT NULL,
 	votes INTEGER,
-	PRIMARY KEY(constituencyId, partyId)
+	electionYear SMALLINT,
+	PRIMARY KEY(constituencyId, partyId, electionYear)
 )
 ```
 Party(Party_ID, Name)  
