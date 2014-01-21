@@ -1,4 +1,8 @@
-[Election Results](http://www.bundeswahlleiter.de/de/bundestagswahlen/BTW_BUND_13/veroeffentlichungen/ergebnisse/kerg.csv)  
+[**Election Results**](http://www.bundeswahlleiter.de/de/bundestagswahlen/BTW_BUND_13/veroeffentlichungen/ergebnisse/kerg.csv) 
+extracted by the parser found [here](), resulting in data found [here](https://github.com/a-d/spatial.election/blob/master/spatial.election.data/electionResultObjects.csv)  
+```
+COPY public.electionresult FROM path_to_file WITH csv DELIMITER ',' QUOTE '"'
+```
 
 **Parties**  
 extracted from the election results and copied to a separate .csv file [here](https://github.com/a-d/spatial.election/blob/master/spatial.election.data/parties.csv)
