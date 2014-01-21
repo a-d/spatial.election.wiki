@@ -7,7 +7,7 @@ COPY public.electionresult FROM path_to_file WITH csv DELIMITER ',' QUOTE '"'
 **Parties**  
 extracted from the election results and copied to a separate .csv file [here](https://github.com/a-d/spatial.election/blob/master/spatial.election.data/parties.csv)
 ```
-COPY public.party FROM path_to_file WITH DELIMITER ';'
+COPY public.party FROM path_to_file WITH DELIMITER ','
 ```  
 
 **Shape Files**
