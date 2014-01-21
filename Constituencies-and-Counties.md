@@ -42,19 +42,7 @@ Available Layers
  * _Landkreise_ -> "county"
  * _Wahlkreise_ -> "constituency"
 
-2. Add a table "constituency_meta" to later add important meta information of _Wahlkreise_.
-```-- Add tables for meta information
-CREATE TABLE public.constituency_meta
-(
-  wkr_nr smallint NOT NULL,
-  population bigint NOT NULL,
-  CONSTRAINT prim PRIMARY KEY (wkr_nr)
-);
-INSERT INTO constituency_meta (SELECT wkr_nr, 1 FROM constituency);
-```
-
-
-3. Add two materialized SQL-Views (virtual tables) for intersections / dependencies between "county" and "constituency":
+2. Add two materialized SQL-Views (virtual tables) for intersections / dependencies between "county" and "constituency":
 ```-- delete old view
 DROP MATERIALIZED VIEW IF EXISTS public.county_intersecting_constituency;
 
@@ -92,14 +80,14 @@ CREATE UNIQUE INDEX county_intersecting_constituency_unique
 
 ## 4. Derivation of _County_ <-> _Constituency_
 
-Once the constituency meta information about the population is added, you can fully use the county<->constituency dependency relation. Take Berlin for example:
+Take _Berlin_ for example:
 
  1) `select * from county_intersecting_constituency where county_label like '%Berlin%' order by area_intersection;`
 
  This request results in a join of intersecting counties and constituencies, with information about the area of the participate county, constituency and of course the intersection. A normalized intersection **"quota"** index is calculated, which defines the areal influence of a constituency to a county. The sum of all constituency "quota" of a county is 1.
 
 ```
-county_id |	constituency_id	 |	county_label |	constituency_label		 |	area_intersection  |	area_intersection  |	area_constituency  |	area_county
+county_id |	constituency_id	 |	county_label |	constituency_label		 |	area_intersection  |	area_quota  |	area_constituency  |	area_county
 ----------+----------------------+-------------------+-----------------------------------+-------------------------+-----------------------+-----------------------+--------------------
 141	  |	58    		 |	"Berlin"     |	"Oberhavel  Havelland II"	 |	  2803665.490080   |	0.00316685814074   |	2472931758.37186   |	885316816.471166
 141	  |	63    		 |	"Berlin"     |	"Frankfurt (Oder)  Oder-[...]"   |	  5752379.328977   |	0.00649755449466   |	2405885789.94363   |	885316816.471166
