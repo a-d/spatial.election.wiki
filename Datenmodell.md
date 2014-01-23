@@ -22,11 +22,25 @@ CREATE TABLE electionresult
 ```
 Party(Party_ID, Name)  
 ```
-CREATE TABLE public.party 
+CREATE TABLE party
 (
-	partyId SERIAL NOT NULL,
-	name CHARACTER(200),
-	PRIMARY KEY(partyId)
+  partyid serial NOT NULL,
+  name character(200),
+  color character varying(255),
+  partyname character varying(255),
+  CONSTRAINT party_pkey PRIMARY KEY (partyid)
+)
+```
+
+**Election**  
+Election(election_ID, date, year)
+```
+CREATE TABLE election
+(
+  electionid bigint NOT NULL,
+  date timestamp without time zone,
+  year integer NOT NULL,
+  CONSTRAINT election_pkey PRIMARY KEY (electionid)
 )
 ```
 **Constituency Data**  
