@@ -44,8 +44,10 @@ CREATE TABLE election
 )
 ```
 **Constituency Data**  
-Constituency 1<->n ConstituencyData  
-ConstituencyData(Constituency_ID, Key(string), Value(string/int/etc))  
+Constituency 1<->n ConstituencyData n <-> 1 ConstituencyDataKeys
+ConstituencyData(Constituency_ID, Key_ID, Value)  
+ConstituencyDataKeys(Key_ID, name)  
+
 ```
 CREATE TABLE public.constituency_data
 (
@@ -58,8 +60,10 @@ CREATE TABLE public.constituency_data
 )
 ```
 **County Data**  
-County 1 <-> n CountyData  
-CountyData(County_ID, Key(string), Value(string/int/etc))  
+County 1 <-> n CountyData n <-> 1 CountyDataKeys
+CountyData(County_ID, Key_ID, Value)  
+CountyDataKeys(Key_ID, name)  
+
 ```
 CREATE TABLE public.county_data
 (
