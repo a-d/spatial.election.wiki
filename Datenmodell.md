@@ -1,3 +1,9 @@
+### General Approach
+![uml](http://i.imgur.com/U5LwQf9.png)
+
+
+### Implementation
+
 **Election Results**  
 Constituency 1<->n ElectionResult n<->1 Party  
 ElectionResult(Constituency_ID, Party_ID, election_ID, primaryVotes, secondaryVotes)  
