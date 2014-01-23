@@ -1,14 +1,23 @@
 **Election Results**  
 Constituency 1<->n ElectionResult n<->1 Party  
-ElectionResult(Constituency_ID, Party_ID, electionYear, Votes)  
+ElectionResult(Constituency_ID, Party_ID, election_ID, primaryVotes, secondaryVotes)  
 ```
-CREATE TABLE public.electionResult 
+CREATE TABLE electionresult
 (
-	constituencyId INTEGER NOT NULL,
-	partyId INTEGER NOT NULL,
-	votes INTEGER,
-	electionYear SMALLINT,
-	PRIMARY KEY(constituencyId, partyId, electionYear)
+  constituencyid integer NOT NULL,
+  partyid integer NOT NULL,
+  "primaryVotes" integer,
+  "secondaryVotes" integer,
+  election_electionid bigint,
+  CONSTRAINT constituency_fk FOREIGN KEY (constituencyid)
+      REFERENCES constituency (gid) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION,
+  CONSTRAINT election_fk FOREIGN KEY (election_electionid)
+      REFERENCES election (electionid) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION,
+  CONSTRAINT party_fk FOREIGN KEY (partyid)
+      REFERENCES party (partyid) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION
 )
 ```
 Party(Party_ID, Name)  
