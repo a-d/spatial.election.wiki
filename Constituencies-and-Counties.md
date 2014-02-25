@@ -43,7 +43,8 @@ Available Layers
  * _Wahlkreise_ -> "constituency"
 
 2. Add two materialized SQL-Views (virtual tables) for intersections / dependencies between "county" and "constituency":
-```-- delete old view
+```sql
+-- delete old view
 DROP MATERIALIZED VIEW IF EXISTS public.county_intersecting_constituency;
 
 -- create area intersection view
@@ -81,12 +82,13 @@ CREATE UNIQUE INDEX county_intersecting_constituency_unique
 ## 4. Derivation of _County_ <-> _Constituency_
 
 Take _Berlin_ for example:
-
- 1) `select * from county_intersecting_constituency where county_label like '%Berlin%' order by area_intersection;`
+```sql
+select * from county_intersecting_constituency where county_label like '%Berlin%' order by area_intersection;
+```
 
  This request results in a join of intersecting counties and constituencies, with information about the area of the participate county, constituency and of course the intersection. A normalized intersection **"quota"** index is calculated, which defines the areal influence of a constituency to a county. The sum of all constituency "quota" of a county is 1.
 
-```
+```sql
 county_id |	constituency_id	 |	county_label |	constituency_label		 |	area_intersection  |	area_quota  |	area_constituency  |	area_county
 ----------+----------------------+-------------------+-----------------------------------+-------------------------+-----------------------+-----------------------+--------------------
 141	  |	58    		 |	"Berlin"     |	"Oberhavel  Havelland II"	 |	  2803665.490080   |	0.00316685814074   |	2472931758.37186   |	885316816.471166
