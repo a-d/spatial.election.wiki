@@ -1,10 +1,8 @@
-
-# Frontend
-
 ### Structuring the page  
 As mentioned in the [Frameworks](https://github.com/a-d/spatial.election/wiki/Frameworks) Section we used the Twitter Bootstrap Framework to desgin our application. Though responsive design is not a priority, the framework does provide easy to use abstractions to structure a page, plus makes it easy to stick to a coherent design.  
+
 By providing HTML tags with predefined class attributes Bootstrap enables its user to easily enhance his/her application. The following snippet divides the page horizontally in two sections, one a third of the total width, the other two thirds.
-```
+```html
 <div class="row">
 	<div class="col-md-4">
         .....
@@ -14,6 +12,23 @@ By providing HTML tags with predefined class attributes Bootstrap enables its us
         </div>
 </div>
 ```
+A second feature we made extensive use of is standardized layout for a variety of HTML elements, in the example shown below, for lists, list items and a normal _div_ tag 
+```html
+<div class="panel-body">
+    <ul class="list-group">
+        <li class="list-group-item" ng-repeat="c in constituencyIds">
+        ....
+    </ul>
+</div>
+```
 ### Building the map  
+Within the main div tag of the page the map is displayed. As described elsewhere the data to be displayed is loaded on startup with a call to the REST API provided by our backend.   
+
+First a _svg_ element and a projection are created.  
+```javascript 
+var vis = d3.select("#mysvg").append("svg:svg").attr("width", width).attr("height", height); 
+var projection = d3.geo.mercator().center([10.45, 51.30]).scale(2500).translate([width/2,height/2]);
+```
+
 
 ### Getting the data
