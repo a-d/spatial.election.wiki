@@ -1,6 +1,6 @@
 *** Structuring the page
 
-As mentioned in the [Frameworks](https://github.com/a-d/spatial.election/wiki/Frameworks) Section we used the Twitter Bootstrap Framework to desgin our application. Though responsive design is not a priority, the framework does provide easy to use abstractions to structure a page, plus makes it easy to stick to a coherent design.  
+As mentioned in the [[Frameworks|Frameworks]] Section we used the Twitter Bootstrap Framework to desgin our application. Though responsive design is not a priority, the framework does provide easy to use abstractions to structure a page, plus makes it easy to stick to a coherent design.  
 
 By providing HTML tags with predefined class attributes Bootstrap enables its user to easily enhance his/her application. The following snippet divides the page horizontally in two sections, one a third of the total width, the other two thirds.
 ```html
