@@ -1,5 +1,5 @@
 ### General Approach
-![uml](http://i.imgur.com/U5LwQf9.png)
+![uml](http://i.imgur.com/KIQu2J3.png)
 
 
 ### Implementation
