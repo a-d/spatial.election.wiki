@@ -14,5 +14,5 @@ _[Screenshot of current development stage]_
     1. [Data Model](https://github.com/a-d/spatial.election/wiki/Datenmodell)
     2. [Database Layer](https://github.com/a-d/spatial.election/wiki/Database-Layer)
     3. [Constituencies and Counties](https://github.com/a-d/spatial.election/wiki/Constituencies-and-Counties)
-    4. [RESTful API](https://github.com/a-d/spatial.election/wiki/Rest)
+    4. [RESTful API](https://github.com/a-d/spatial.election/wiki/Restful-API)
     5. [Frontend](https://github.com/a-d/spatial.election/wiki/Frontend)
