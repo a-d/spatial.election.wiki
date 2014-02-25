@@ -1,1 +1,0 @@
-jersey details
