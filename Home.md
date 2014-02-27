@@ -1,6 +1,4 @@
-_[Screenshot of current development stage]_
-
-# Structure
+# Table of contents
 
 1. Project 
  1. [Description](https://github.com/a-d/spatial.election/wiki/Description)
