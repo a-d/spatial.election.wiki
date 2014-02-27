@@ -4,7 +4,6 @@ _[Screenshot of current development stage]_
 
 1. Project 
  1. [Description](https://github.com/a-d/spatial.election/wiki/Description)
- 2. [Requirements](https://github.com/a-d/spatial.election/wiki/Requirements)
  3. [Data Sources](https://github.com/a-d/spatial.election/wiki/Data-Sources)
 
 2. Implementation
