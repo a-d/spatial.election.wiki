@@ -1,3 +1,9 @@
+## Table of Contents
+
+1. General Approach
+2. Implementation
+
+
 ### General Approach
 ![uml](http://i.imgur.com/KIQu2J3.png)
 
@@ -7,7 +13,7 @@
 **Election Results**  
 Constituency 1<->n ElectionResult n<->1 Party  
 ElectionResult(Constituency_ID, Party_ID, election_ID, primaryVotes, secondaryVotes)  
-```
+```sql
 CREATE TABLE electionresult
 (
   constituencyid integer NOT NULL,
@@ -27,7 +33,7 @@ CREATE TABLE electionresult
 )
 ```
 Party(Party_ID, Name)  
-```
+```sql
 CREATE TABLE party
 (
   partyid serial NOT NULL,
@@ -40,7 +46,7 @@ CREATE TABLE party
 
 **Election**  
 Election(election_ID, date, year)
-```
+```sql
 CREATE TABLE election
 (
   electionid bigint NOT NULL,
@@ -54,7 +60,7 @@ Constituency 1<->n ConstituencyData n <-> 1 ConstituencyDataKeys
 ConstituencyData(Constituency_ID, Key_ID, Value)  
 ConstituencyDataKeys(Key_ID, name)  
 
-```
+```sql
 CREATE TABLE public.constituency_data
 (
   gid BIGINT NOT NULL,
@@ -70,7 +76,7 @@ County 1 <-> n CountyData n <-> 1 CountyDataKeys
 CountyData(County_ID, Key_ID, Value)  
 CountyDataKeys(Key_ID, name)  
 
-```
+```sql
 CREATE TABLE public.county_data
 (
   gid BIGINT NOT NULL,
