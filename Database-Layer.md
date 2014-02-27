@@ -1,4 +1,10 @@
-### Hibernate
+## Table of Contents
+
+1. Hibernate
+2. Data Access Object
+3. JAX-RS API 2.0
+
+### 1. Hibernate
 Hibernate is an open source persistence and ORM framework for Java. It is being used to map Java classes to database tables and provides means to query and retrieve data without writing SQL.  
 The mapping is done via annotations which is being used for attributes as well as relations between entities (many-to-one, many-to-many, etc.). In order for Hibernate to manage the persistence, the class has to provide a no arguments constructor. We used an extension to Hibernate called Hibernate Spatial which also provides support for spatial data types such as Point and MultiPolygon. Find an example below:
 ```java
@@ -27,7 +33,7 @@ public class Constituency extends ExportableGeometry implements Serializable {
     ......
 ``` 
 
-### Data Access Object
+### 2. Data Access Object
 ![Data Access Object UML Diagram by Oracle (Core J2EE Patterns)](http://www.oracle.com/ocom/groups/public/@otn/documents/digitalasset/146804.jpg)
 
 The pattern is used to provide a layer of abstraction between the actual data source and the application logic using the data. By defining a couple of interfaces and providing different implementing classes for the different data sources changing the data source of an application becomes rather easy.
@@ -39,7 +45,7 @@ Below a UML diagram of our DAO classes.
 Though it might seem a little bit over the top to use such a rather complex structure for a small scale project, we deemed it good software engineering practice to separate data access from application logic. Moreover if a follow up project wants to measure the performance of different databases while using the application or simply decides to switch the underlying database they simply need to implement another set of Data Access Object classes.
 
 
-### JAX-RS API 2.0
+### 3. JAX-RS API 2.0
 With the help of JAX-RS plain Java Objects can be exposed as RESTful Web resources independent of the underlying technology using a declarative and annotation based API.
 ```java
 @Path("/constituency")
