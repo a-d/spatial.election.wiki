@@ -1,1 +1,0 @@
-Single Page Web Application connected to database via RESTful API
