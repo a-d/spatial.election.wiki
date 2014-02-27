@@ -1,3 +1,9 @@
+** Table of Contents
+
+1. Structuring the page
+2. Building the map
+3. Getting the data
+
 *** Structuring the page
 
 As mentioned in the [[Frameworks|Frameworks]] Section we used the Twitter Bootstrap Framework to desgin our application. Though responsive design is not a priority, the framework does provide easy to use abstractions to structure a page, plus makes it easy to stick to a coherent design.  
