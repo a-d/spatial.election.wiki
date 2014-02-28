@@ -22,6 +22,6 @@ Setting up a Maven multiple-project hierarchy is not difficult. All it takes are
 
 ***
 
-Congratulation, you've did it! Now you are ready to use the _spatial.election_ software with source code. You can alter the code, as well as build and run the application. If you already have [Setup the PostgreSQL server|Setup-PostgreSQL] you can go on learning how to [use the software|Running].
+Congratulation, you've did it! Now you are ready to use the _spatial.election_ software with source code. You can alter the code, as well as build and run the application. If you already have [[Setup the PostgreSQL server|Setup-PostgreSQL]] you can go on learning how to [[use the software|Running]].
 
 ![eclipse ready](http://i.imgur.com/EeGnXjg.png)
