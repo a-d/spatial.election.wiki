@@ -1,4 +1,4 @@
-Setting up a Maven multiple-project hierarchy is not difficult. All it takes are 5 easy steps:
+Setting up a Maven multiple-project hierarchy is not difficult. All it takes are 6 easy steps:
 
 
  1. Download and install the [Eclipse](https://www.eclipse.org/downloads/)-IDE (integrated development environment), if you don't have already. You can use the standard edition.
