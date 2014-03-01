@@ -1,4 +1,4 @@
-There are 3 different ways to run the application. But first open up Eclipse, you previously have set up. 
+There are 3 different ways to run the application. But first open up Eclipse, you previously have [[set up|Setup-Eclipse]]. 
 
 ## 1) Debugging inside of Eclipse
 
