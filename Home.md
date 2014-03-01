@@ -21,3 +21,10 @@
  2. [Live spatial.election Database](postgresql://178.254.23.23:5432)
  3. [Mirror spatial.election WAR](http://userpage.fu-berlin.de/~al3x/spatial.election.war)
  4. [Mirror spatial.election JAR](http://userpage.fu-berlin.de/~al3x/spatial.election.jar)
+
+
+
+
+***
+
+![image](http://i.imgur.com/JKGj20F.png)
