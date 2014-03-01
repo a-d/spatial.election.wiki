@@ -25,11 +25,11 @@ Available Layers
 
 ### Visualization
 
-![WahlkreiseNLandkreise](http://i.imgur.com/y85CXB4.png)
+![WahlkreiseNLandkreise1](http://i.imgur.com/K4GjcyV.png)
 
 ### Issues
 
-![WahlkreisVLandkreis](http://i.imgur.com/m3YWplu.png)
+![WahlkreisVLandkreis](http://i.imgur.com/HdnNLcV.png)
 
 1. _Wahlkreise_ and _Landkreise_ are not dependent, thus their areas are freely intersecting each other.
 2. _Wahlkreise_ and _Landkreise_ show a different degree of accuracy in position and detail when it comes to border polygons.
