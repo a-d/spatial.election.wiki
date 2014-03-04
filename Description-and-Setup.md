@@ -17,7 +17,3 @@ We built a web based application connecting statistical data with the results of
 ### Wiki Overview
 The wiki is meant to give an overview of the application describing general concepts used in the development and pointing out interesting features and solution.  
 The first part is focussed on the data sources, the second part deals with the actual implementation. 
-
-### Setup
-The wiki can be checked out as any git repository by appending `wiki.git` to the 'normal' URL used when checking out the project.
-To run the project, checkout the repository, import the projects into Eclipse as Maven projects and build and run them. Once the project is running you can access the map at localhost:8080/election/map.html
