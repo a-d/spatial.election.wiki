@@ -17,7 +17,7 @@ There are 3 different ways to run the application. But first open up Eclipse, yo
 1. Run the Maven command "Install" on the root project, to build all files.
    ![eclipse build1](http://i.imgur.com/fvcN51B.png)
 2. The build might take some seconds. In the end there should be an "BUILD SUCCESS".
-   !(eclipse build2](http://i.imgur.com/v13HHJO.png)
+   ![eclipse build2](http://i.imgur.com/v13HHJO.png)
 3. Go to the "server" subproject directory, navigate to target. There you should find an executable jar. You can start it with _java -jar [...].jar_.
    ![eclipse build3](http://i.imgur.com/wFn3GVG.png)
 3. Use your browser to open http://localhost:9191/
